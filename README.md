@@ -159,6 +159,7 @@
 153. [AI实战51｜客户资料能不能交给Agent？先把保密、脱敏和数据出境这几关过了](docs/agent-practice-51-client-data-security-ABL-20260902-V1.md)
 154. [AI实战52｜大文档更新别只在聊天框里说：直接把提示词批注到文档里](docs/agent-practice-52-inline-comments-context-update-ABL-20260920-V1.md)
 155. [举报专项核查意见通用教程（发行人律师）](docs/ipo-complaint-special-verification-guide-ABL-20261014-V1.md)
+156. [视觉设计与 PPT 反 AI 味（Anti-Slop）规范](docs/anti-slop-design-and-ppt-ABL-20261208-V1.md)
 
 ## 附加版本
 
@@ -167,6 +168,7 @@
 ## 更新记录
 
 | 日期 | 文件 | 更新内容 |
+| 2026-12-08 | [视觉设计与 PPT 反 AI 味（Anti-Slop）规范](docs/anti-slop-design-and-ppt-ABL-20261208-V1.md) | 新增视觉设计与 PPT 反 AI 味（Anti-Slop）规范（脱敏公开版）：涵盖网页/UI/HTML 演示与 PPTX 的配色、容器、排版、图标、文案硬红线，以及 60-30-10 正向原则与交付前真图目视验收门禁。 |
 | 2026-10-14 | [举报专项核查意见通用教程（发行人律师）](docs/ipo-complaint-special-verification-guide-ABL-20261014-V1.md) | 新增发行人律师举报专项核查通用教程，涵盖接案、核查意见、底稿、内核文件、券商稿与律师稿同步、批注处理和交付自检，并附分阶段指令模板。 |
 | 2026-09-20 | [AI实战52｜大文档更新别只在聊天框里说：直接把提示词批注到文档里](docs/agent-practice-52-inline-comments-context-update-ABL-20260920-V1.md) | AI实战系列新增第52篇：针对反馈问询回复、补充法律意见书、律师工作报告、尽调报告等几十页至上百页的大文档更新，采用“完整项目上下文＋全局规则＋文档内局部批注”的方式降低Agent猜测空间；把Word批注直接作为局部提示词，明确改什么、依据什么、保留什么以及不确定事项如何处理；为不同资料设定事实来源优先级，先汇总批注任务清单再逐项执行，完成后同时生成修改说明，并专项检查旧报告期残留以及数据—正文—结论一致性；附可直接复制的大文档更新提示词。 |
 | 2026-09-12 | [AI入门04｜看懂大模型的参数、思维强度和上下文窗口](docs/ai-basics-04-params-thinking-context-ABL-20260912-V1.md) | 整篇替换"AI入门04"：由《AI是真的理解你，还是只是在预测下一个字？》改为《看懂大模型的参数、思维强度和上下文窗口》，讲清模型名称在描述四件事——参数（7B/70B 只是规模参考，混合专家架构下不能只比数字，越大越吃显存算力）、思维强度（低/中/High 调的是本次回答可用的推理计算量而非模型本身，简单任务低强度、复杂任务再调高，且无行业统一标准）、上下文窗口（100万 Token 的容量含义，"装得进去"≠"分析得准确"，材料越多越要准确命名、标明优先级、拆阶段、要求标注引用来源）、Flash/Pro 及 Mini/Max/Thinking/Preview 等厂商产品标签（同代 Flash 可能超过上一代 Pro，不能凭名字横向比较）；最后给出按任务选模型的原则：合适的模型，在合适的思维强度下，处理适合它的任务；文件换用新 slug（params-thinking-context），旧地址 /tutorials/ai-basics-04-next-token-prediction 由网站侧 301 跳转至新地址。 |
